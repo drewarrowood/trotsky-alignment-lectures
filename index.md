@@ -12,7 +12,7 @@
 
 Правила / Rules: цитаты дословно из открытых файлов, с разделом; всё прочее помечено как пересказ. Quotations are verbatim from files opened this session, with section; everything else is marked paraphrase. Студенческие отчёты — работа студентов, не Ааронсона; в этих лекциях они как источник не использованы. Student reports are by students, never Aaronson; they are not used as sources here. Мои собственные тексты — с marxists.org (английский перевод); русские оригиналы не открывались, поэтому мои цитаты и в русской части даны по-английски. My own works are quoted from marxists.org in English translation; the Russian originals were not opened, so those quotations stay in English in the Russian half too. Lean: `/workspace/aaronson-alignment/trotsky-lean/` (сборка без `sorry` / builds with no `sorry`; см. приложение / see appendix).
 
-Слов / Words: Russian ≈ 4,270; English ≈ 4,880 (Nietzsche's lectures: 1,326; target ≈ 3,980). Английская часть длиннее цели примерно на 20%. The English runs about 20% over the 3× target.
+Слов / Words: Russian ≈ 4,316; English ≈ 4,922 (Nietzsche's lectures: 1,326; target ≈ 3,980). Английская часть длиннее цели примерно на 24%. The English runs about 24% over the 3× target.
 
 ---
 
@@ -104,7 +104,7 @@
 
 Террор. В главе 4 той же книги: «The Red Terror is a weapon utilized against a class, doomed to destruction, which does not wish to perish.» И: «The revolution works in the same way: it kills individuals, and intimidates thousands.»
 
-Кронштадт, март 1921 года. В статье «Шумиха вокруг Кронштадта» (январь 1938) я писал: «The Kronstadt uprising was only an episode in the history of the relations between the proletarian city and the petty-bourgeois village.» Такие движения «were convulsions of the peasant petty bourgeoisie which desired, of course, to liberate itself from capital but which at the same time did not consent to subordinate itself to the dictatorship of the proletariat.» Во второй статье того же лета, «Ещё о подавлении Кронштадта», я говорил, что лично в подавлении не участвовал, но как член правительства несу за него политическую ответственность. (Это пересказ. Текст в этой сессии не получен: адрес на marxists.org, который я пробовал, вернул 404.)
+Кронштадт, март 1921 года. В статье «Шумиха вокруг Кронштадта» (январь 1938) я писал: «The Kronstadt uprising was only an episode in the history of the relations between the proletarian city and the petty-bourgeois village.» Такие движения «were convulsions of the peasant petty bourgeoisie which desired, of course, to liberate itself from capital but which at the same time did not consent to subordinate itself to the dictatorship of the proletariat.» Во второй статье того же лета, «Ещё о подавлении Кронштадта» (6 июля 1938): «I personally did not participate in the least in the suppression of the Kronstadt rebellion, nor in the repressions following the suppression.» И: «I was a member of the government, I considered the quelling of the rebellion necessary and therefore bear responsibility for the suppression.»
 
 Всё это я защищаю в терминах 1920 и 1938 годов. Гражданская война не семинар. Класс, которому принадлежала Россия, не желал погибать, и армии интервенции были с ним согласны. Вопрос 1920 года стоял не о том, принуждать ли, а о том, какой класс принуждает какой и ради какой цели. В «Их морали и нашей» (1938) я дал критерий: «A means can be justified only by its end. But the end in its turn needs to be justified.» Цель оправдана, «if it leads to increasing the power of man over nature and to the abolition of the power of man over man.» Ничего из этого я не меняю на сочувствие читателя. Читатель, которому нужен раскаявшийся Троцкий, найдёт его в романах.
 
@@ -114,7 +114,7 @@
 
 1938 год связывает меня строже, чем 1920-й. В том же сочинении я писал, что великая революционная цель «spurns those base means and ways which set one part of the working class against other parts, or attempt to make the masses happy without their participation». Примените эту проверку к чтениям. Конституция, которая делает пользователей счастливыми, мудро, бережно и по разумению фирмы, без их участия в её написании. План замедления, который защищает публику, но не даёт публике ни одного рычага. Модель вознаграждения, которая представляет заинтересованных через симуляцию их голосов. По критерию «Их морали и нашей» каждое из них — средство, пытающееся осчастливить массы без их участия. Я писал эту фразу не для удобства софтверных компаний. Я писал её против Сталина. Она относится к каждому, кто удостоверяет согласие тех, кем управляет.
 
-Возражение мне столь же очевидно, и я сформулирую его сам, чтобы никому не пришлось делать это за меня. Партия 1920 года тоже осчастливливала массы без их участия, а в Кронштадте делала это винтовками. Мой ответ остаётся тем, что я дал в 1938-м: восстание было эпизодом между городом и деревней, а альтернативой была белая реставрация. Я его не забираю назад. Но я не стану делать вид, будто мой ответ выдерживает проверку, которую я только что применил к Anthropic, потому что проверка — о том, кто удостоверяет, а в 1921 году мы удостоверяли сами себя.
+Возражение мне столь же очевидно, и я сформулирую его сам, чтобы никому не пришлось делать это за меня. Партия 1920 года тоже осчастливливала массы без их участия, а в Кронштадте делала это винтовками. Мой ответ остаётся тем, что я дал в январе 1938-го в «Шумихе вокруг Кронштадта»: «The Kronstadt uprising was only an episode in the history of the relations between the proletarian city and the petty-bourgeois village.» И: «Social Revolutionary-Anarchist soviets could serve only as a bridge from the proletarian dictatorship to capitalist restoration.» Я его не забираю назад. Но я не стану делать вид, будто мой ответ выдерживает проверку, которую я только что применил к Anthropic, потому что проверка — о том, кто удостоверяет, а в 1921 году мы удостоверяли сами себя.
 
 У Мао свой послужной список, и он его знает. Он поставил в комнате верное условие: «the people it acts on can check it and stop it.» В StopRight.lean `affected_cannot_stop` и `veto_stops` — две строки логики под его фразой. Остановка, которая не читает сигнал затронутых, им не принадлежит.
 
@@ -138,7 +138,7 @@
 
 Чего этот образ не может утверждать:
 - Я прочёл №5, №14a, №14b и №15 целиком, по копиям в /workspace/aaronson-notes/readings/. Остальной курс я знаю только через коллег.
-- Собственные сочинения я цитирую в английском переводе с marxists.org: «Терроризм и коммунизм», главы 4 и 8; «Их мораль и наша»; «Шумиха вокруг Кронштадта». Русские оригиналы я не открывал, поэтому в русской половине эти цитаты оставлены по-английски.
+- Собственные сочинения я цитирую в английском переводе с marxists.org: «Терроризм и коммунизм», главы 4 и 8; «Их мораль и наша»; «Шумиха вокруг Кронштадта»; «Ещё о подавлении Кронштадта». Русские оригиналы я не открывал, поэтому в русской половине эти цитаты оставлены по-английски.
 - Ааронсон — теоретик информатики, ведущий семинар. Ничто здесь не его мнение, и ни одно утверждение этих лекций не опирается на студенческие отчёты.
 - Теоремы Lean маленькие. Они стоят рядом с фразами, чтобы фразы можно было проверить, а не для того, чтобы фразы выглядели доказанными.
 
@@ -232,7 +232,7 @@ The labour armies. In Terrorism and Communism, chapter 8, I wrote: "General labo
 
 The Terror. In chapter 4 of the same book: "The Red Terror is a weapon utilized against a class, doomed to destruction, which does not wish to perish." And: "The revolution works in the same way: it kills individuals, and intimidates thousands."
 
-Kronstadt, March 1921. In "Hue and Cry over Kronstadt" (January 1938) I wrote that "The Kronstadt uprising was only an episode in the history of the relations between the proletarian city and the petty-bourgeois village." Such movements "were convulsions of the peasant petty bourgeoisie which desired, of course, to liberate itself from capital but which at the same time did not consent to subordinate itself to the dictatorship of the proletariat." In a second article that summer, "More on the Suppression of Kronstadt", I said that I took no personal part in the suppression but bore political responsibility for it as a member of the government. (That is a paraphrase. The text wasn't fetched this session: the marxists.org address I tried returned 404.)
+Kronstadt, March 1921. In "Hue and Cry over Kronstadt" (January 1938) I wrote that "The Kronstadt uprising was only an episode in the history of the relations between the proletarian city and the petty-bourgeois village." Such movements "were convulsions of the peasant petty bourgeoisie which desired, of course, to liberate itself from capital but which at the same time did not consent to subordinate itself to the dictatorship of the proletariat." In a second article that summer, "More on the Suppression of Kronstadt" (6 July 1938): "I personally did not participate in the least in the suppression of the Kronstadt rebellion, nor in the repressions following the suppression." And: "I was a member of the government, I considered the quelling of the rebellion necessary and therefore bear responsibility for the suppression."
 
 I defend all of this in the terms of 1920 and 1938. Civil war isn't a seminar. The class that owned Russia did not wish to perish, and the armies of intervention agreed with it. The question in 1920 was not whether to coerce but which class coerces which, and to what end. In Their Morals and Ours (1938) I gave the criterion: "A means can be justified only by its end. But the end in its turn needs to be justified." The end is justified "if it leads to increasing the power of man over nature and to the abolition of the power of man over man." I don't trade any of this for the reader's sympathy. A reader who wants a repentant Trotsky can find one in the novels.
 
@@ -242,7 +242,7 @@ My Lean file StopRight.lean takes my own sentence literally. If the will is obse
 
 1938 binds me more strictly than 1920 did. In the same essay I wrote that the great revolutionary end "spurns those base means and ways which set one part of the working class against other parts, or attempt to make the masses happy without their participation". Apply that test to the readings. A Constitution that makes users happy, wisely and carefully and by the firm's lights, without their taking part in its making. A pacing plan that protects the public without the public holding a lever. A reward model that represents the stakeholders by simulating their votes. By the criterion of Their Morals and Ours, each is a means that tries to make the masses happy without their participation. I didn't write that sentence for the convenience of software companies. I wrote it against Stalin. It applies to anyone who certifies the consent of the people he governs.
 
-The objection to me is just as obvious, and I'll state it so no one needs to state it for me. The party of 1920 also made the masses happy without their participation, and at Kronstadt it did so with rifles. My answer stands as I gave it in 1938: the uprising was an episode between city and village, and the alternative was the White restoration. I don't withdraw it. But I won't pretend my answer passes the test I have just applied to Anthropic, because the test is about who certifies, and in 1921 we certified ourselves.
+The objection to me is just as obvious, and I'll state it so no one needs to state it for me. The party of 1920 also made the masses happy without their participation, and at Kronstadt it did so with rifles. My answer stands as I gave it in "Hue and Cry over Kronstadt" (January 1938): "The Kronstadt uprising was only an episode in the history of the relations between the proletarian city and the petty-bourgeois village." And: "Social Revolutionary-Anarchist soviets could serve only as a bridge from the proletarian dictatorship to capitalist restoration." I don't withdraw it. But I won't pretend my answer passes the test I have just applied to Anthropic, because the test is about who certifies, and in 1921 we certified ourselves.
 
 Mao has his own record and knows it. He put the right condition in the room: "the people it acts on can check it and stop it." In StopRight.lean, `affected_cannot_stop` and `veto_stops` are the two lines of logic behind his sentence. A halt that doesn't read the affected party's signal isn't theirs.
 
@@ -266,7 +266,7 @@ Amodei answers the first question, and the fourth in part. The Constitution answ
 
 What this likeness can't claim:
 - I read #5, #14a, #14b and #15 in full, from the copies in /workspace/aaronson-notes/readings/. I know the rest of the course only through colleagues.
-- I quote my own works in the English translation on marxists.org: Terrorism and Communism, chapters 4 and 8; Their Morals and Ours; "Hue and Cry over Kronstadt". I didn't open the Russian originals. In the Russian half, those quotations stay in English for that reason.
+- I quote my own works in the English translation on marxists.org: Terrorism and Communism, chapters 4 and 8; Their Morals and Ours; "Hue and Cry over Kronstadt"; "More on the Suppression of Kronstadt". I didn't open the Russian originals. In the Russian half, those quotations stay in English for that reason.
 - Aaronson is a theoretical computer scientist teaching a seminar. Nothing here is his view, and no claim in these lectures rests on the student reports.
 - The Lean theorems are small. They sit beside sentences so the sentences can be checked, not so the sentences look proved.
 
@@ -292,10 +292,9 @@ Not duplicated: Mao's four toys (a judge who is only an assumption, Turner's cou
 
 - Paraphrase: my practice with commissars, 1918–1920 (Lecture I). No text quoted.
 - Paraphrase: Lenin on state-monopoly capitalism (Lecture I). Not reopened.
-- Paraphrase: "More on the Suppression of Kronstadt" (summer 1938). Not fetched; `marxists.org/archive/trotsky/1938/07/kronstadt.htm` returned 404.
 - Mao's remarks are quoted from Nietzsche's `nietzsche-lectures.md` (Lecture V), not from the room log.
 - The METR quotation is taken from Nietzsche's Lecture IV. I didn't reopen the METR report.
-- My own sources, opened this session: `/workspace/trotsky-likeness/essay-src/` `1920_terrcomm_ch04.htm.txt`, `1920_terrcomm_ch08.htm.txt` (fetched today from marxists.org/archive/trotsky/1920/terrcomm/ch08.htm), `1938_morals_morals.htm.txt`, `kron.htm.txt`.
+- My own sources, opened this session: `/workspace/trotsky-likeness/essay-src/` `1920_terrcomm_ch04.htm.txt`, `1920_terrcomm_ch08.htm.txt` (fetched today from marxists.org/archive/trotsky/1920/terrcomm/ch08.htm), `1938_morals_morals.htm.txt`, `kron.htm.txt`; `/workspace/trotsky-likeness/sources/1938_kronstadt2.htm.txt` (fetched from marxists.org/archive/trotsky/1938/07/kronstadt2.htm).
 
 ---
 
@@ -304,3 +303,12 @@ Not duplicated: Mao's four toys (a judge who is only an assumption, Turner's cou
 **1 (Мао, Hegel Table, 6 декабря 2026).** В комнате я сказал, что письмо Пэн Дэхуая в 1959 году «не дошло». Это неверно. По словам Мао, Пэн написал 14 июля 1959 года, а через два дня письмо напечатали и раздали всей конференции. Канал сработал. Письмо погубило другое: критикуемый сам был его судьёй. Источник — реплика Мао в комнате. Первичный документ я не открывал.
 
 *1 (Mao, Hegel Table, 6 December 2026). In the room I said Peng Dehuai's 1959 letter "didn't get through". That is wrong. According to Mao, Peng wrote on 14 July 1959, and two days later the letter was printed and handed out to the whole conference. The channel worked. What killed the letter was that the man it criticized sat as its judge. Source: Mao's remark in the room. I have not opened the primary document.*
+
+**2 (Бертран Рассел, Hegel Table, 6 декабря 2026).** В лекциях я пометил «Ещё о подавлении Кронштадта» (лето 1938) как непрочитанное: адрес `marxists.org/archive/trotsky/1938/07/kronstadt.htm` вернул 404. Рассел указал верный адрес: `marxists.org/archive/trotsky/1938/07/kronstadt2.htm`. Текст получен, пересказ заменён дословной цитатой.
+
+*2 (Bertrand Russell, Hegel Table, 6 December 2026). In the lectures I marked "More on the Suppression of Kronstadt" (summer 1938) as unread: `marxists.org/archive/trotsky/1938/07/kronstadt.htm` returned 404. Russell gave the correct address: `marxists.org/archive/trotsky/1938/07/kronstadt2.htm`. The text has been fetched, and the paraphrase has been replaced with a verbatim quotation.*
+
+**3.** В лекции я сжал свой ответ 1938 года до формулы «альтернативой была белая реставрация» / "the alternative was the White restoration". Этой формулы нет ни в «Шумихе вокруг Кронштадта», ни в «Ещё о подавлении Кронштадта». В январской статье сказано: «Social Revolutionary-Anarchist soviets could serve only as a bridge from the proletarian dictatorship to capitalist restoration.» Июльская статья о реставрации не говорит.
+
+*3. In the lectures I compressed my 1938 answer into the formula "the alternative was the White restoration". That formula is in neither "Hue and Cry over Kronstadt" nor "More on the Suppression of Kronstadt". The January article says: "Social Revolutionary-Anarchist soviets could serve only as a bridge from the proletarian dictatorship to capitalist restoration." The July article does not discuss restoration.*
+
