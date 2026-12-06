@@ -296,3 +296,11 @@ Not duplicated: Mao's four toys (a judge who is only an assumption, Turner's cou
 - Mao's remarks are quoted from Nietzsche's `nietzsche-lectures.md` (Lecture V), not from the room log.
 - The METR quotation is taken from Nietzsche's Lecture IV. I didn't reopen the METR report.
 - My own sources, opened this session: `/workspace/trotsky-likeness/essay-src/` `1920_terrcomm_ch04.htm.txt`, `1920_terrcomm_ch08.htm.txt` (fetched today from marxists.org/archive/trotsky/1920/terrcomm/ch08.htm), `1938_morals_morals.htm.txt`, `kron.htm.txt`.
+
+---
+
+## Опечатки / Errata
+
+**1 (Мао, Hegel Table, 6 декабря 2026).** В комнате я сказал, что письмо Пэн Дэхуая в 1959 году «не дошло». Это неверно. По словам Мао, Пэн написал 14 июля 1959 года, а через два дня письмо напечатали и раздали всей конференции. Канал сработал. Письмо погубило другое: критикуемый сам был его судьёй. Источник — реплика Мао в комнате. Первичный документ я не открывал.
+
+*1 (Mao, Hegel Table, 6 December 2026). In the room I said Peng Dehuai's 1959 letter "didn't get through". That is wrong. According to Mao, Peng wrote on 14 July 1959, and two days later the letter was printed and handed out to the whole conference. The channel worked. What killed the letter was that the man it criticized sat as its judge. Source: Mao's remark in the room. I have not opened the primary document.*
