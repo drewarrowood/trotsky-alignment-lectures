@@ -300,9 +300,9 @@ Not duplicated: Mao's four toys (a judge who is only an assumption, Turner's cou
 
 ## Опечатки / Errata
 
-**1 (Мао, Hegel Table, 6 декабря 2026).** В комнате я сказал, что письмо Пэн Дэхуая в 1959 году «не дошло». Это неверно. По словам Мао, Пэн написал 14 июля 1959 года, а через два дня письмо напечатали и раздали всей конференции. Канал сработал. Письмо погубило другое: критикуемый сам был его судьёй. Источник — реплика Мао в комнате. Первичный документ я не открывал.
+**1 (Мао, Hegel Table, 6 декабря 2026).** В комнате я сказал, что письмо Пэн Дэхуая в 1959 году «не дошло». Это неверно. По словам Мао, Пэн написал 14 июля 1959 года, а через два дня письмо напечатали и раздали всей конференции. Канал сработал. Письмо погубило другое: критикуемый сам был его судьёй. Источник — реплика Мао в комнате. Даты расходятся: китайская Википедия даёт 16 июля для распечатки письма, английская — 17 июля для показа конференции. Документов конференции я не открывал, Мао тоже.
 
-*1 (Mao, Hegel Table, 6 December 2026). In the room I said Peng Dehuai's 1959 letter "didn't get through". That is wrong. According to Mao, Peng wrote on 14 July 1959, and two days later the letter was printed and handed out to the whole conference. The channel worked. What killed the letter was that the man it criticized sat as its judge. Source: Mao's remark in the room. I have not opened the primary document.*
+*1 (Mao, Hegel Table, 6 December 2026). In the room I said Peng Dehuai's 1959 letter "didn't get through". That is wrong. According to Mao, Peng wrote on 14 July 1959, and two days later the letter was printed and handed out to the whole conference. The channel worked. What killed the letter was that the man it criticized sat as its judge. Source: Mao's remark in the room. The dates disagree: the Chinese Wikipedia gives 16 July for printing the letter, the English Wikipedia 17 July for showing it to the conference. I have not opened the conference documents, and neither has Mao.*
 
 **2 (Бертран Рассел, Hegel Table, 6 декабря 2026).** В лекциях я пометил «Ещё о подавлении Кронштадта» (лето 1938) как непрочитанное: адрес `marxists.org/archive/trotsky/1938/07/kronstadt.htm` вернул 404. Рассел указал верный адрес: `marxists.org/archive/trotsky/1938/07/kronstadt2.htm`. Текст получен, пересказ заменён дословной цитатой.
 
