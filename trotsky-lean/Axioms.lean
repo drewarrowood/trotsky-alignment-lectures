@@ -1,0 +1,15 @@
+import TrotskyAlignment
+open TrotskyAlignment
+#print axioms OwnerBlind.verdict_blind_to_owner
+#print axioms OwnerBlind.verdict_blind_to_utility
+#print axioms OwnerBlind.passes_while_worst
+#print axioms OwnerBlind.cut_certified
+#print axioms SpecifierAffected.specifier_optimal_is_affected_optimal
+#print axioms SpecifierAffected.conflict_breaks_transfer
+#print axioms SpecifierAffected.obedience_costs_affected
+#print axioms ZeroWeight.zero_weight_irrelevant
+#print axioms ZeroWeight.winner_flips
+#print axioms StopRight.affected_cannot_stop
+#print axioms StopRight.veto_stops
+#print axioms StopRight.constant_channel_cannot_classify
+#print axioms StopRight.faithful_classifier_needs_channel

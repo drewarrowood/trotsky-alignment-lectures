@@ -1,0 +1,19 @@
+✔ [8/12] Built TrotskyAlignment.StopRight (2.7s)
+✔ [10/12] Built TrotskyAlignment (1.6s)
+Build completed successfully (12 jobs).
+--- axioms ---
+'TrotskyAlignment.OwnerBlind.verdict_blind_to_owner' does not depend on any axioms
+'TrotskyAlignment.OwnerBlind.verdict_blind_to_utility' does not depend on any axioms
+'TrotskyAlignment.OwnerBlind.passes_while_worst' depends on axioms: [propext]
+'TrotskyAlignment.OwnerBlind.cut_certified' does not depend on any axioms
+'TrotskyAlignment.SpecifierAffected.specifier_optimal_is_affected_optimal' does not depend on any axioms
+'TrotskyAlignment.SpecifierAffected.conflict_breaks_transfer' depends on axioms: [propext]
+'TrotskyAlignment.SpecifierAffected.obedience_costs_affected' depends on axioms: [propext]
+'TrotskyAlignment.ZeroWeight.zero_weight_irrelevant' depends on axioms: [propext]
+'TrotskyAlignment.ZeroWeight.winner_flips' does not depend on any axioms
+'TrotskyAlignment.StopRight.affected_cannot_stop' does not depend on any axioms
+'TrotskyAlignment.StopRight.veto_stops' does not depend on any axioms
+'TrotskyAlignment.StopRight.constant_channel_cannot_classify' does not depend on any axioms
+'TrotskyAlignment.StopRight.faithful_classifier_needs_channel' does not depend on any axioms
+--- sorry grep ---
+none

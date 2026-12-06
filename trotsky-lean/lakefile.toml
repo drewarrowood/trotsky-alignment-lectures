@@ -1,0 +1,6 @@
+name = "trotsky-alignment"
+version = "0.1.0"
+defaultTargets = ["TrotskyAlignment"]
+
+[[lean_lib]]
+name = "TrotskyAlignment"
